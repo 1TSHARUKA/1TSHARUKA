@@ -9,5 +9,5 @@ I am a **Computational Social Science Researcher** dedicated to leveraging data 
 * **Georgetown University / University of Waterloo** Alum.
 
 ### 📫 Let's Connect
-* **LinkedIn:** [linkedin.com/in/tian-tong-7578b0297](https://www.linkedin.com/in/tian-tong-7578b0297/)
+* [**LinkedIn**](https://www.linkedin.com/in/tian-tong-7578b0297/)
 * **GitHub:** You are here! 
