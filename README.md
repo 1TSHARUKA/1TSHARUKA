@@ -4,6 +4,7 @@ I am a **Computational Social Science Researcher** dedicated to leveraging data 
 
 ### 🔭 Currently Working On
 * Inclusive Democracy and Development (ID2) Lab, Stanford University
+* Department of Sociology, Yale University
   
 ### 🎓 Education & Background
 * **Georgetown University / University of Waterloo** Alum.
